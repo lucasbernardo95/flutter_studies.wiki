@@ -1,0 +1,1 @@
+file:///home/bernardo/Imagens/calculadora1.png test
